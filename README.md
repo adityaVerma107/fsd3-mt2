@@ -2,6 +2,10 @@
 
 A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that enables students to submit complaints about campus facilities and allows administrators to track, search, filter, update, and resolve them through a modern SaaS-style dashboard.
 
+## Live Application
+
+- [Open the live CampusCare application](https://fsd3-mt2-1-a46l.onrender.com/)
+
 ---
 
 ## Features
